@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 
 const teamMembers = [
   {
-    name: "Dr. Rajesh Kumar",
+    name: "Mr. Mudassir Raza",
     position: "Chief Executive Officer",
     image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop",
     bio: "Over 25 years of experience in environmental technology and sustainable solutions.",
@@ -15,51 +15,6 @@ const teamMembers = [
     linkedin: "#",
     email: "rajesh.kumar@covantatech.com"
   },
-  {
-    name: "Priya Sharma",
-    position: "Chief Technology Officer",
-    image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop",
-    bio: "PhD in Environmental Engineering with expertise in clean room technology and water treatment systems.",
-    expertise: ["Clean Room Design", "R&D", "Process Optimization"],
-    linkedin: "#",
-    email: "priya.sharma@covantatech.com"
-  },
-  {
-    name: "Arun Patel",
-    position: "Head of Operations",
-    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop",
-    bio: "15+ years managing large-scale environmental projects across India and Southeast Asia.",
-    expertise: ["Project Management", "Quality Control", "Supply Chain"],
-    linkedin: "#",
-    email: "arun.patel@covantatech.com"
-  },
-  {
-    name: "Sneha Reddy",
-    position: "Director of Sustainability",
-    image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop",
-    bio: "Leading our commitment to carbon neutrality and circular economy principles.",
-    expertise: ["ESG Strategy", "Carbon Footprint", "Sustainability Reporting"],
-    linkedin: "#",
-    email: "sneha.reddy@covantatech.com"
-  },
-  {
-    name: "Vikram Singh",
-    position: "Head of Sales & Marketing",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
-    bio: "Building strategic partnerships and expanding market presence across industries.",
-    expertise: ["Business Development", "Strategic Partnerships", "Market Analysis"],
-    linkedin: "#",
-    email: "vikram.singh@covantatech.com"
-  },
-  {
-    name: "Dr. Anjali Desai",
-    position: "Research & Development Lead",
-    image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop",
-    bio: "PhD in Chemical Engineering, pioneering innovative solutions in waste management.",
-    expertise: ["Material Science", "Process Innovation", "Patents"],
-    linkedin: "#",
-    email: "anjali.desai@covantatech.com"
-  }
 ];
 
 export default function Team() {

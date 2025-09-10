@@ -34,24 +34,28 @@ const App = () => (
         <ScrollToTop />
         <Routes>
           <Route path="/" element={<Index />} />
+          
           <Route path="/about" element={<About />} />
-          <Route path="/team" element={<Team />} />
-          <Route path="/certifications" element={<Certifications />} />
-          <Route path="/products" element={<Services />} />
-          <Route path="/products/services" element={<Services />} />
-          <Route path="/products/catalog" element={<Products />} />
-          <Route path="/case-studies" element={<Projects />} />
-          <Route path="/projects" element={<Projects />} />
-          <Route path="/clients" element={<Clients />} />
-          <Route path="/resources" element={<Resources />} />
-          <Route path="/careers" element={<Careers />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/consulting-services" element={<ConsultingServices />} />
-          <Route path="/maintenance-support" element={<MaintenanceSupport />} />
-          <Route path="/get-quote" element={<GetQuote />} />
+          <Route path="/about/team" element={<Team />} />
+          <Route path="/about/certifications" element={<Certifications />} />
+
+          <Route path="/products" element={<Products />} />
           <Route path="/products/cleanroom" element={<CleanRoomSolutions />} />
           <Route path="/products/water-treatment" element={<WaterTreatmentSystems />} />
           <Route path="/products/waste-management" element={<WasteManagement />} />
+
+          <Route path="/services" element={<Services />} />
+          <Route path="/services/consulting-services" element={<ConsultingServices />} />
+          <Route path="/services/maintenance-support" element={<MaintenanceSupport />} />
+          
+          <Route path="/company/case-studies" element={<Projects />} />
+          <Route path="/company/projects" element={<Projects />} />
+          <Route path="/company/clients" element={<Clients />} />
+          <Route path="/company/resources" element={<Resources />} />
+          <Route path="/company/careers" element={<Careers />} />
+
+          <Route path="/get-quote" element={<GetQuote />} />
+          <Route path="/contact" element={<Contact />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

@@ -6,41 +6,39 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 const navigation = [
   { name: 'Home', href: '/' },
-  { 
-    name: 'About', 
+  {
+    name: 'About',
     href: '/about',
     submenu: [
       { name: 'Our Story', href: '/about' },
-      { name: 'Our Team', href: '/team' },
-      { name: 'Certifications', href: '/certifications' }
+      { name: 'Our Team', href: '/about/team' },
+      { name: 'Certifications', href: '/about/certifications' }
     ]
   },
-  { 
-    name: 'Solutions', 
+  {
+    name: 'Solutions',
     href: '/products',
     submenu: [
       { name: 'Clean Room Solutions', href: '/products/cleanroom' },
       { name: 'Water Treatment', href: '/products/water-treatment' },
       { name: 'Waste Management', href: '/products/waste-management' },
-      { name: 'Product Catalog', href: '/products/catalog' }
     ]
   },
-  { 
-    name: 'Services', 
-    href: '/consulting-services',
+  {
+    name: 'Services',
+    href: '/services',
     submenu: [
-      { name: 'Consulting Services', href: '/consulting-services' },
-      { name: 'Maintenance Support', href: '/maintenance-support' }
+      { name: 'Consulting Services', href: '/services/consulting-services' },
+      { name: 'Maintenance Support', href: '/services/maintenance-support' }
     ]
   },
-  { 
-    name: 'Company', 
-    href: '/projects',
+  {
+    name: 'Company',
     submenu: [
-      { name: 'Case Studies', href: '/projects' },
-      { name: 'Our Clients', href: '/clients' },
-      { name: 'Resources', href: '/resources' },
-      { name: 'Careers', href: '/careers' }
+      { name: 'Case Studies', href: '/company/projects' },
+      { name: 'Our Clients', href: '/company/clients' },
+      { name: 'Resources', href: '/company/resources' },
+      { name: 'Careers', href: '/company/careers' }
     ]
   },
   { name: 'Contact', href: '/contact' }
@@ -66,12 +64,11 @@ export function Header() {
   };
 
   return (
-    <motion.header 
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        isScrolled 
-          ? 'bg-white/95 backdrop-blur-xl border-b border-border' 
+    <motion.header
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${isScrolled
+          ? 'bg-white/95 backdrop-blur-xl border-b border-border'
           : 'bg-transparent'
-      }`}
+        }`}
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.5 }}
@@ -80,7 +77,7 @@ export function Header() {
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2 group">
-            <motion.div 
+            <motion.div
               className="w-10 h-10 bg-gradient-to-r from-primary to-accent rounded-lg flex items-center justify-center"
               whileHover={{ rotate: 360, scale: 1.1 }}
               transition={{ duration: 0.5 }}
@@ -102,44 +99,47 @@ export function Header() {
                 onMouseEnter={() => item.submenu && setActiveDropdown(item.name)}
                 onMouseLeave={() => setActiveDropdown(null)}
               >
-                  {item.submenu ? (
-                    <button
-                      className={`nav-link flex items-center space-x-1 ${
-                        isActivePage(item.href) ? 'text-primary font-medium' : ''
+                {item.submenu ? (
+                  <Link
+                    to={item.href ? item.href : '#'}
+                    className={`nav-link flex items-center space-x-1 ${isActivePage(item.href) ? 'text-primary font-medium' : ''
                       }`}
+                  >
+                    <button
+                      className={`nav-link flex items-center space-x-1 ${isActivePage(item.href) ? 'text-primary font-medium' : ''
+                        }`}
                     >
                       <span>{item.name}</span>
                       <ChevronDown className="w-4 h-4" />
                     </button>
-                  ) : (
-                    <Link
-                      to={item.href}
-                      className={`nav-link flex items-center space-x-1 ${
-                        isActivePage(item.href) ? 'text-primary font-medium' : ''
+                  </Link>
+                ) : (
+                  <Link
+                    to={item.href}
+                    className={`nav-link flex items-center space-x-1 ${isActivePage(item.href) ? 'text-primary font-medium' : ''
                       }`}
-                    >
-                      <span>{item.name}</span>
-                    </Link>
-                  )}
+                  >
+                    <span>{item.name}</span>
+                  </Link>
+                )}
 
                 {/* Dropdown Menu */}
                 <AnimatePresence>
                   {item.submenu && activeDropdown === item.name && (
-                    <motion.div 
+                    <motion.div
                       className="absolute top-full left-0 pt-2"
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0, y: 10 }}
-                      // transition={{ duration: 0.2 }}
                       onMouseEnter={() => setActiveDropdown(item.name)}
                       onMouseLeave={() => setActiveDropdown(null)}
                     >
-                      <div className="bg-white rounded-lg shadow-xl border border-border py-2">
+                      <div className="bg-white rounded-lg shadow-xl border border-border p-2 inline-block whitespace-nowrap">
                         {item.submenu.map((subItem) => (
                           <Link
                             key={subItem.name}
                             to={subItem.href}
-                            className="block px-4 py-2 text-sm text-foreground hover:bg-muted/50 transition-colors hover:translate-x-1"
+                            className="block rounded-sm px-4 py-2 text-sm text-foreground hover:bg-muted/100 transition-colors "
                             onClick={() => setActiveDropdown(null)}
                           >
                             {subItem.name}
@@ -185,11 +185,10 @@ export function Header() {
                   {!item.submenu ? (
                     <Link
                       to={item.href}
-                      className={`block px-3 py-2 rounded-md text-base font-medium transition-colors ${
-                        isActivePage(item.href)
+                      className={`block px-3 py-2 rounded-md text-base font-medium transition-colors ${isActivePage(item.href)
                           ? 'text-primary bg-muted/50'
                           : 'text-foreground hover:bg-muted/50'
-                      }`}
+                        }`}
                       onClick={() => setIsOpen(false)}
                     >
                       {item.name}

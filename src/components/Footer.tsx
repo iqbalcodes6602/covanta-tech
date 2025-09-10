@@ -16,9 +16,9 @@ import { Input } from '@/components/ui/input';
 
 const quickLinks = [
   { name: 'About Us', href: '/about' },
-  { name: 'Our Services', href: '/products' },
-  { name: 'Case Studies', href: '/projects' },
-  { name: 'Careers', href: '/careers' },
+  { name: 'Our Services', href: '/services' },
+  { name: 'Case Studies', href: '/company/projects' },
+  { name: 'Careers', href: '/company/careers' },
   { name: 'Contact', href: '/contact' }
 ];
 
@@ -26,8 +26,8 @@ const services = [
   { name: 'Clean Room Solutions', href: '/products/cleanroom' },
   { name: 'Water Treatment', href: '/products/water-treatment' },
   { name: 'Waste Management', href: '/products/waste-management' },
-  { name: 'Consulting Services', href: '/consulting-services' },
-  { name: 'Maintenance Support', href: '/maintenance-support' }
+  { name: 'Consulting Services', href: '/services/consulting-services' },
+  { name: 'Maintenance Support', href: '/services/maintenance-support' }
 ];
 
 const certifications = [
