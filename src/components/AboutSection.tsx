@@ -184,7 +184,7 @@ export function AboutSection() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                   
                   {/* Floating Stats Cards */}
-                  <div className="absolute -bottom-6 -left-6 right-6">
+                  <div className="absolute bottom-6 left-6 right-6">
                     <div className="grid grid-cols-2 gap-4">
                       {stats.map((stat, index) => {
                         const Icon = stat.icon;
@@ -206,13 +206,13 @@ export function AboutSection() {
                               transition={{ duration: 0.5 }}
                             >
                               <div className="w-8 h-8 bg-primary/10 rounded-lg flex items-center justify-center">
-                                <Icon className="w-4 h-4 text-primary" />
+                                <Icon className="w-4 h-4 text-white" />
                               </div>
                             </motion.div>
                             <div className="text-2xl font-bold text-primary mb-1">
                               <AnimatedCounter end={stat.value} suffix={stat.suffix} />
                             </div>
-                            <div className="text-xs text-muted-foreground">{stat.label}</div>
+                            <div className="text-xs text-white">{stat.label}</div>
                           </motion.div>
                         );
                       })}

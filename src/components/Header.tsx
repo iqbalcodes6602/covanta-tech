@@ -127,10 +127,10 @@ export function Header() {
                   {item.submenu && activeDropdown === item.name && (
                     <motion.div 
                       className="absolute top-full left-0 pt-2"
-                      initial={{ opacity: 0, y: -10 }}
+                      initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: -10 }}
-                      transition={{ duration: 0.2 }}
+                      exit={{ opacity: 0, y: 10 }}
+                      // transition={{ duration: 0.2 }}
                       onMouseEnter={() => setActiveDropdown(item.name)}
                       onMouseLeave={() => setActiveDropdown(null)}
                     >
