@@ -19,6 +19,7 @@ import {
   Wrench
 } from 'lucide-react';
 import productsImage from '@/assets/products-showcase.jpg';
+import { Link } from 'react-router-dom';
 
 const stpProducts = [
   {
@@ -159,7 +160,7 @@ const Products = () => {
               Our Products
             </Badge>
             <h1 className="text-4xl lg:text-6xl font-bold mb-6">
-              Premium <span className="text-accent">Water Treatment</span> Equipment
+              Premium <span className="text-gradient-animated">Water Treatment</span> Equipment
             </h1>
             <p className="text-xl mb-8 text-white/90 max-w-3xl mx-auto">
               Comprehensive range of water and wastewater treatment products designed for 
@@ -170,10 +171,14 @@ const Products = () => {
                 View Product Catalog
                 <Download className="ml-2 w-4 h-4" />
               </Button>
-              <Button variant="outline" className="bg-white/10 border-white/30 text-white hover:bg-white/20">
-                Get Quote
-                <ArrowRight className="ml-2 w-4 h-4" />
-              </Button>
+              <Link
+                to="/get-quote"
+              >
+                <Button variant="outline" className="bg-white/10 border-primary text-primary hover:bg-primary">
+                  Get Quote
+                  <ArrowRight className="ml-2 w-4 h-4" />
+                </Button>
+              </Link>
             </div>
           </div>
         </div>
@@ -539,11 +544,15 @@ const Products = () => {
               tailored to your specific requirements and site conditions.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-white text-primary hover:bg-white/90">
-                Request Custom Quote
-                <ArrowRight className="ml-2 w-4 h-4" />
-              </Button>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+              <Link
+                to="/get-quote"
+              >
+                <Button size="lg" className="bg-white text-primary hover:bg-white/90">
+                  Request Custom Quote
+                  <ArrowRight className="ml-2 w-4 h-4" />
+                </Button>
+              </Link>
+              <Button size="lg" variant="outline" className="bg-transparent border-white text-white hover:bg-white/10">
                 Download Catalog
                 <Download className="ml-2 w-4 h-4" />
               </Button>

@@ -22,14 +22,17 @@ import WaterTreatmentSystems from "./pages/WaterTreatmentSystems";
 import WasteManagement from "./pages/WasteManagement";
 import Team from "./pages/Team";
 import Certifications from "./pages/Certifications";
+import ChatBot from "./components/Chatbot";
 
 const queryClient = new QueryClient();
+export const EMAIl_KEY = "7779a4f5-dac5-4950-bcf0-cb2db7ec22ae"
 
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
       <Toaster />
       <Sonner />
+      <ChatBot />
       <BrowserRouter>
         <ScrollToTop />
         <Routes>

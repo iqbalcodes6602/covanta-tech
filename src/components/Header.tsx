@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { motion, AnimatePresence } from 'framer-motion';
+import logo from '@/assets/logo.jpeg';
 
 const navigation = [
   { name: 'Home', href: '/' },
@@ -19,6 +20,7 @@ const navigation = [
     name: 'Solutions',
     href: '/products',
     submenu: [
+      { name: 'Explore Our Products', href: '/products' },
       { name: 'Clean Room Solutions', href: '/products/cleanroom' },
       { name: 'Water Treatment', href: '/products/water-treatment' },
       { name: 'Waste Management', href: '/products/waste-management' },
@@ -28,6 +30,7 @@ const navigation = [
     name: 'Services',
     href: '/services',
     submenu: [
+      { name: 'Our Services', href: '/services' },
       { name: 'Consulting Services', href: '/services/consulting-services' },
       { name: 'Maintenance Support', href: '/services/maintenance-support' }
     ]
@@ -40,8 +43,7 @@ const navigation = [
       { name: 'Resources', href: '/company/resources' },
       { name: 'Careers', href: '/company/careers' }
     ]
-  },
-  { name: 'Contact', href: '/contact' }
+  }
 ];
 
 export function Header() {
@@ -77,13 +79,11 @@ export function Header() {
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2 group">
-            <motion.div
-              className="w-10 h-10 bg-gradient-to-r from-primary to-accent rounded-lg flex items-center justify-center"
-              whileHover={{ rotate: 360, scale: 1.1 }}
-              transition={{ duration: 0.5 }}
+            <div
+              className="w-10 h-10 bg-white rounded-sm flex items-center justify-center"
             >
-              <span className="text-white font-bold text-xl">C</span>
-            </motion.div>
+              <img src={logo} alt="Covanta Logo" className="w-9 h-9 object-contain" />
+            </div>
             <div className="hidden sm:block">
               <span className="text-xl font-bold text-foreground">Covanta</span>
               <span className="text-sm text-muted-foreground block">Technology Pvt Ltd</span>

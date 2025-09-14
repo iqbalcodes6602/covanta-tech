@@ -156,7 +156,7 @@ const Services = () => {
               Our Services
             </Badge>
             <h1 className="text-4xl lg:text-6xl font-bold mb-6">
-              Comprehensive <span className="text-accent">Water & Waste</span> Solutions
+              Comprehensive <span className="text-gradient-animated">Water & Waste</span> Solutions
             </h1>
             <p className="text-xl mb-8 text-white/90 max-w-3xl mx-auto">
               From design to commissioning, maintenance to upgradation - we provide end-to-end 

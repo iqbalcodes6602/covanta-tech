@@ -114,11 +114,9 @@ export function AboutSection() {
                     >
                       <div className="flex items-start space-x-3 p-4 rounded-lg bg-white/50 backdrop-blur-sm hover:bg-white transition-all cursor-pointer group">
                         <motion.div 
-                          className="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors"
-                          animate={hoveredFeature === index ? { rotate: 360 } : { rotate: 0 }}
-                          transition={{ duration: 0.5 }}
+                          className="w-7 h-7 p-1 bg-primary/10 rounded-lg flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors"
                         >
-                          <Icon className="w-5 h-5 text-primary group-hover:text-white" />
+                          <Icon className="w-7 h-7 text-primary group-hover:text-white" />
                         </motion.div>
                         <div>
                           <h4 className="font-semibold text-sm mb-1">{feature.title}</h4>

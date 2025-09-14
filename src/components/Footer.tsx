@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
+import logo from '@/assets/logo.jpeg';
 
 const quickLinks = [
   { name: 'About Us', href: '/about' },
@@ -68,8 +69,10 @@ export function Footer() {
           {/* Company Info */}
           <div className="lg:col-span-1">
             <div className="flex items-center space-x-2 mb-6">
-              <div className="w-10 h-10 bg-gradient-to-r from-primary to-accent rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-xl">C</span>
+              <div
+                className="w-10 h-10 bg-white rounded-sm flex items-center justify-center"
+              >
+                <img src={logo} alt="Covanta Logo" className="w-9 h-9 object-contain" />
               </div>
               <div>
                 <span className="text-xl font-bold">Covanta</span>
@@ -140,18 +143,18 @@ export function Footer() {
               <div className="flex items-start space-x-3">
                 <MapPin className="w-5 h-5 text-accent mt-0.5 flex-shrink-0" />
                 <div className="text-sm text-slate-300">
-                  <p>123 Technology Park,</p>
-                  <p>Industrial Area,</p>
-                  <p>Mumbai, Maharashtra 400001</p>
+                  <p>Eldeco Kusum Plaza, Nishatganj</p>
+                  <p>Lucknow, Uttar Pradesh</p>
+                  <p>India</p>
                 </div>
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-accent" />
-                <span className="text-sm text-slate-300">+91 22 1234 5678</span>
+                <span className="text-sm text-slate-300">+91 6394995496</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-accent" />
-                <span className="text-sm text-slate-300">info@covantatech.com</span>
+                <span className="text-sm text-slate-300">covantaindia@gmail.com</span>
               </div>
             </div>
 
