@@ -274,7 +274,7 @@ const ChatBot = () => {
         className="fixed bottom-6 right-20 z-50"
       >
         <a
-          href="http://wa.me/918115540055"
+          href="http://wa.me/916394995496"
           target="_blank"
           rel="noopener noreferrer"
           style={{ display: 'inline-block' }}
