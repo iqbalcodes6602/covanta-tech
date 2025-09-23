@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { motion } from 'framer-motion';
 import { AnimatedCounter } from '@/components/AnimatedCounter';
 import { MagneticButton } from '@/components/MagneticButton';
-import heroImage from '@/assets/hero-cleanroom.jpg';
+import heroImage from '@/assets/hero.png';
 
 const stats = [
   { icon: CheckCircle, value: 500, suffix: '+', label: 'Projects Delivered' },
@@ -33,7 +33,7 @@ export function Hero() {
           alt="Covanta Technology Clean Room Facility"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-primary/100 via-primary/80 to-accent/100" />
+        <div className="absolute inset-0 bg-gradient-to-r from-primary/80 via-primary/70 to-accent/80" />
         <div className="absolute inset-0 bg-black/20" />
       </div>
 
